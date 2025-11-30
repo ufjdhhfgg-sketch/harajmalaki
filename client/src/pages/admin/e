@@ -1,0 +1,8 @@
+client/src/pages/admin/
+├── Dashboard.tsx
+├── Auctions.tsx
+├── AddAuction.tsx
+├── EditAuction.tsx
+├── Users.tsx
+├── Categories.tsx
+└── Settings.tsx
